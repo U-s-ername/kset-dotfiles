@@ -7,3 +7,4 @@ set ruler
 
 noremap č l
 noremap l h
+syntax on
